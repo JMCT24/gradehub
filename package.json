@@ -1,0 +1,9 @@
+{
+  "name": "gradehub",
+  "version": "11.1.1",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node server.js", "demo": "MOCK=1 node server.js", "probe": "node --env-file=.env probe.js" },
+  "dependencies": { "jsdom": "^24.1.0" },
+  "engines": { "node": ">=18.14" }
+}

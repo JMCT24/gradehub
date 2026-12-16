@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Grade Bridge",
+  "version": "11.1.1",
+  "description": "Sends the grades and assignments shown on your Aspen Classes and Assignments pages to your own dashboard at 127.0.0.1. Nothing leaves your computer.",
+  "permissions": ["storage"],
+  "host_permissions": ["http://127.0.0.1/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    { "matches": ["https://aspen.darienps.org/aspen/*"], "js": ["content.js"], "run_at": "document_idle" }
+  ],
+  "action": { "default_title": "Grade Bridge", "default_popup": "popup.html" }
+}

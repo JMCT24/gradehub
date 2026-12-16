@@ -1,0 +1,13 @@
+<!doctype html><meta charset="utf-8">
+<style>
+body{width:290px;margin:0;padding:16px;background:#0f0d1d;color:#f4f2ff;font:13px/1.5 system-ui}
+h1{font-size:15px;margin:0 0 8px;background:linear-gradient(90deg,#fff,#d8b4fe);-webkit-background-clip:text;background-clip:text;color:transparent}
+.s{padding:8px 10px;border-radius:10px;background:rgba(255,255,255,.07);margin-bottom:10px}.ok{color:#34f5c5}.bad{color:#ff9aa8}
+label{display:block;color:#a39fc4;margin:8px 0 3px}input{width:90px;padding:5px 8px;border-radius:8px;border:1px solid #3a3560;background:#000;color:#fff}
+button{margin-top:10px;margin-right:6px;padding:6px 12px;border-radius:999px;border:0;color:#fff;font-weight:600;cursor:pointer;background:linear-gradient(90deg,#7c3aed,#ec4899)}
+</style>
+<h1>Grade Bridge ⚡</h1>
+<div class="s" id="s">checking…</div>
+<label>Dashboard port</label><input id="port" type="number" min="1" max="65535">
+<div><button id="now">Send now</button><button id="crawl">Sync assignments</button><button id="open">Open dashboard</button></div>
+<script src="popup.js"></script>
